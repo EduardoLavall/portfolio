@@ -96,3 +96,10 @@ body.dev{--a:#80caff;--b:#69e3b4}
 .art-rpa{--cover:#72e0ca;--coverbg:#204642}
 .art-truco{--cover:#f0c28a;--coverbg:#573b2c}
 @media(prefers-reduced-motion:reduce){.project-tile:hover .project-pixel{transform:none}}
+
+/* Featured published websites */
+.art-verttigo{--cover:#ff92da;--coverbg:#20132e;background:radial-gradient(ellipse at 50% 55%,#4c214b,#101021 62%,#08090f)}
+.art-rubink{--cover:#f6d0bb;--coverbg:#341b29;background:radial-gradient(ellipse at 50% 55%,#502131,#160f1b 63%,#08090f)}
+.client-wordmark{font:800 clamp(29px,6vw,63px)/1 system-ui,sans-serif;letter-spacing:.045em;text-shadow:0 0 22px #ef64ba66;text-align:center}
+.client-wordmark span{color:#f76aa8}.art-rubink .client-wordmark{font-family:Georgia,serif;letter-spacing:.11em}.art-rubink .client-wordmark span{color:#e87883}.client-wordmark small{display:block;font-size:.25em;letter-spacing:.5em;margin-top:12px}
+.client-work{border-color:#55718b}.client-work .card-body .kicker{color:#b5e6ff}
