@@ -62,3 +62,17 @@ body.dev{--a:#80caff;--b:#69e3b4}
 .hud-bar .keyboard-hint{color:#8295a9}
 @media(max-width:700px){.hero-grid{padding-top:38px;gap:25px}.hero h1{font-size:clamp(49px,11vw,74px)}.portrait{max-width:130px}.path{grid-template-columns:66px 1fr auto;min-height:116px;padding:13px;gap:12px}.path .icon{width:66px;height:66px}.path .icon svg{width:60px;height:60px}.path strong{font-size:24px}.path small{font-size:12px}.hud-bar .keyboard-hint{display:none}.navlinks a{padding:3px}.brand{font-size:19px}.kicker{font-size:15px}}
 @media(prefers-reduced-motion:reduce){.path:hover,.btn:hover,.path:hover .icon svg{transform:none}}
+
+.inventory-case{display:grid;grid-template-columns:1fr minmax(190px,290px);gap:28px;align-items:center;margin:24px 0;background:#111b2a;border:2px solid #425b72;box-shadow:4px 4px #050811;padding:25px}
+.inventory-copy h3{font:600 32px/1.1 var(--pixel);margin:7px 0 12px}
+.inventory-note{font-size:12px;margin-top:12px;color:#9baec2}
+.inventory-grid{display:grid;grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(4,1fr);aspect-ratio:6/4;gap:3px;background-color:#0c1422;background-image:linear-gradient(to right,#36485d 1px,transparent 1px),linear-gradient(to bottom,#36485d 1px,transparent 1px);background-size:calc(100% / 6) 25%;padding:4px;border:3px solid #415971}
+.inv-item{display:grid;place-items:center;background:#244b4c;border:2px solid #61dfc6;color:#8ef8db;font:30px var(--pixel);text-shadow:2px 2px #07131a;transition:transform .2s}
+.inv-item:hover{transform:translateY(-3px)}
+.inv-ram{grid-area:1/1/3/3;background:#512b51;border-color:#db8fd2;color:#ffb8e6}
+.inv-chip{grid-area:1/3/2/5}
+.inv-weapon{grid-area:3/1/4/5;background:#2b3d65;border-color:#86a8ef;color:#b5d3ff}
+.inv-med{grid-area:1/5/3/7;background:#284638;border-color:#7ccf91;color:#b5efbf}
+.inv-chip2{grid-area:4/5/5/7}
+.stage canvas:focus-visible{outline:3px solid var(--a);outline-offset:-4px}
+@media(max-width:700px){.inventory-case{grid-template-columns:1fr;gap:20px;padding:18px}.inventory-grid{max-width:300px;width:100%}.inventory-copy h3{font-size:27px}}
