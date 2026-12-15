@@ -76,3 +76,23 @@ body.dev{--a:#80caff;--b:#69e3b4}
 .inv-chip2{grid-area:4/5/5/7}
 .stage canvas:focus-visible{outline:3px solid var(--a);outline-offset:-4px}
 @media(max-width:700px){.inventory-case{grid-template-columns:1fr;gap:20px;padding:18px}.inventory-grid{max-width:300px;width:100%}.inventory-copy h3{font-size:27px}}
+
+/* Curated project library — decorative cartridge covers, not game captures. */
+.project-tile{display:flex;flex-direction:column}
+.project-tile .card-body{flex:1;display:flex;flex-direction:column}
+.project-tile .actions{margin-top:auto;padding-top:18px}
+.project-art{--cover:#6ae5ce;--coverbg:#182c34;position:relative;display:grid;place-items:center;aspect-ratio:16/7;isolation:isolate;overflow:hidden;border-bottom:3px solid #35455d;background:linear-gradient(145deg,#0a1220,var(--coverbg));color:var(--cover)}
+.project-art:before{content:"";position:absolute;inset:0;z-index:-1;background-image:linear-gradient(90deg,#ffffff0d 1px,transparent 1px),linear-gradient(#ffffff0d 1px,transparent 1px);background-size:16px 16px}
+.project-art:after{content:"";position:absolute;inset:9px;border:1px dashed currentColor;opacity:.25;pointer-events:none}
+.project-pixel{font:700 clamp(52px,8vw,92px)/1 var(--pixel);text-shadow:5px 5px #080d17,8px 8px #0005;transform:translateY(-5px);transition:transform .2s}
+.project-tile:hover .project-pixel{transform:translateY(-10px) scale(1.06)}
+.project-art-label{position:absolute;bottom:16px;left:18px;font:600 12px var(--pixel);letter-spacing:.07em}
+.art-corner{position:absolute;top:16px;right:18px;font:10px monospace;opacity:.75}
+.art-voxel{--cover:#92dfa8;--coverbg:#243b35}
+.art-farm{--cover:#cbe988;--coverbg:#39452c}
+.art-workshop{--cover:#cdb6ff;--coverbg:#3d3159}
+.art-xp{--cover:#ffe291;--coverbg:#51402d}
+.art-trackpad{--cover:#92ceff;--coverbg:#253958}
+.art-rpa{--cover:#72e0ca;--coverbg:#204642}
+.art-truco{--cover:#f0c28a;--coverbg:#573b2c}
+@media(prefers-reduced-motion:reduce){.project-tile:hover .project-pixel{transform:none}}
