@@ -24,7 +24,11 @@
     count.className = 'ram-carousel-count'; count.setAttribute('aria-live','polite');
     toggle.textContent = 'Ver tudo'; toggle.setAttribute('aria-expanded','false');
     toggle.setAttribute('aria-label','Ver tudo: ' + label);
-    bar.append(prev,count,next,toggle); track.before(bar);
+    bar.append(prev,count,next,toggle);
+    if (heading?.classList.contains('ram-gallery-category')) {
+      const row = document.createElement('div'); row.className = 'ram-category-row';
+      heading.before(row); row.append(heading,bar);
+    } else { track.before(bar); }
     let active = 0, lastActive = 0, expanded = false, pending = false;
     function indexAtScroll() {
       if (track.scrollLeft >= track.scrollWidth - track.clientWidth - 2) return slides.length - 1;
