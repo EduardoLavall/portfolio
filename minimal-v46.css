@@ -316,3 +316,58 @@ a:focus-visible,button:focus-visible,canvas:focus-visible,iframe:focus-visible{o
 .ram-media-gallery .ram-clip-icon{font-size:0}
 .ram-media-gallery .ram-clip-icon:before{content:"";display:block;width:0;height:0;border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent currentColor;margin-left:2px}
 .ram-media-gallery .ram-clip-toggle[aria-pressed="true"] .ram-clip-icon:before{box-sizing:border-box;width:12px;height:16px;border-style:solid;border-width:0 4px;border-color:currentColor;margin-left:0}
+
+/* v4.10 — editorial minimalism: let the content and the actual links do the work. */
+.brand small,.build-stamp{display:none}
+.top,.hero,.section,.footer{border:0}
+.navlinks a:hover,.navlinks [aria-current="page"],nav .navlinks [aria-current="page"]{color:var(--red);background:transparent;border:0;box-shadow:none}
+.navlinks a:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.path,.path:nth-child(2){grid-template-columns:minmax(0,1fr);gap:0;border:0;padding:10px 0;background:none}
+.path:hover,.path:focus-visible{border:0}
+.path .icon,.path .arrow,.path .key{display:none}
+.card,.feature,.mini,.job,.inventory-case{border:0;border-radius:0;box-shadow:none;background:transparent}
+.card img,.ram-gallery img,.site-preview,.preview-toolbar,.preview-caption,.preview-viewport{border:0}
+.job .icon{border:0;background:transparent}
+.card-body,.feature-body,.mini,.job,.inventory-case{padding:16px 0}
+.tag:not(:last-child){border-right:0}
+.project-details summary:before,.project-details[open] summary:before{display:none;content:none}
+.project-details summary{color:#d5d5d9;text-decoration:underline;text-decoration-color:#65656d;text-underline-offset:4px}
+.game .ram-gameplay,.dev .ram-crosslink{border:0;box-shadow:none;background:transparent;padding:16px 0}
+.game .ram-gameplay .ram-video-frame{border:0;box-shadow:none}
+.portrait{border:0;padding:0}
+.stage,.ram-gallery,.inventory-grid,.stat{border:0;box-shadow:none}
+.feature>.ram-media-gallery{border:0;background:transparent;padding:12px 0}
+.ram-media-gallery .ram-shot,.ram-media-gallery .ram-clip{border:0;box-shadow:none;outline:none;background:transparent}
+.ram-media-gallery .ram-shot:focus-visible,.ram-media-gallery .ram-clip-toggle:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.ram-lightbox{border:0;box-shadow:none}
+.ram-lightbox-toolbar,.ram-lightbox-nav{border:0}
+.mobile-rail-controls,.ram-carousel-controls{border:0}
+.mobile-rail-controls .rail-toggle:after,.mobile-rail-controls .rail-toggle[aria-expanded="true"]:after{display:none;content:none}
+.mobile-rail-controls .ram-carousel-count{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;min-width:0!important;border:0!important}
+@media(max-width:820px){
+ .top{background:#0b0b0d}
+ .mobile-rail-controls{justify-content:flex-end;gap:0;margin:0 0 4px;border:0;min-height:44px}
+ .mobile-rail-controls .rail-toggle,.ram-media-gallery .mobile-rail-controls .rail-toggle{font:600 13px/1.4 system-ui,sans-serif;color:#d3d3d8;padding:4px 0;min-width:44px;min-height:44px}
+ .mobile-rail-controls .rail-step,.ram-media-gallery .mobile-rail-controls .rail-step{
+  position:absolute!important;width:1px!important;height:1px!important;min-width:0!important;min-height:0!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip-path:inset(50%)!important;white-space:nowrap!important;border:0!important
+ }
+ .mobile-rail-controls .rail-step:focus-visible,.ram-media-gallery .mobile-rail-controls .rail-step:focus-visible{
+  position:static!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;clip-path:none!important;overflow:visible!important;margin:0!important
+ }
+ .ram-media-gallery .ram-category-row{gap:8px;margin:4px 0 0;min-height:44px}
+ .ram-media-gallery .mobile-rail-controls{margin:0}
+ .ram-media-gallery .mobile-rail-controls .rail-toggle{font-size:13px}
+ .feature>.ram-media-gallery{padding:8px 0}
+ .ram-media-gallery .ram-shot>img,.ram-media-gallery .ram-clip-toggle,.ram-media-gallery .ram-clip img{border-radius:2px}
+ .mobile-rail>.card,.mobile-rail>.job,.mobile-rail>.mini{border:0;box-shadow:none;background:transparent}
+ .mobile-rail>.card .card-body,.mobile-rail>.mini,.mobile-rail.jobs>.job{padding:10px 0}
+ .game .ram-gameplay,.dev .ram-crosslink{padding:12px 0}
+ .card-body,.feature-body,.mini,.job,.inventory-case{padding:12px 0}
+ .mobile-rail{scrollbar-width:none}
+ .mobile-rail::-webkit-scrollbar{display:none}
+}
+@media(max-width:820px) and (hover:hover) and (pointer:fine){
+ .mobile-rail-controls:hover .rail-step:not([hidden]){
+  position:static!important;width:44px!important;height:44px!important;min-width:44px!important;min-height:44px!important;clip-path:none!important;overflow:visible!important;margin:0!important
+ }
+}

@@ -12,7 +12,8 @@
       const shot = shots[index], label = shot.dataset.label;
       picture.src = shot.href;
       picture.alt = shot.querySelector('img').alt;
-      title.textContent = (index + 1) + ' / ' + shots.length + ' · ' + label;
+      title.textContent = label;
+      title.setAttribute('aria-label', label + ', captura ' + (index + 1) + ' de ' + shots.length);
       original.href = shot.href;
     }
     if (typeof dialog.showModal === 'function') {
